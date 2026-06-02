@@ -1,0 +1,80 @@
+{
+    "activeFile": "C:/Users/theet/Downloads/cmpm120/Pathfinder/assets/tiny-town-tileset.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "#tilemap_packed_dungeon": {
+            "scaleInEditor": 4
+        },
+        "C:/Users/theet/Downloads/cmpm120/Pathfinder/assets/tiny-town-tileset.tmx": {
+            "scale": 1.5556249999999998,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 319.80715146645247,
+                "y": 200.24106066693452
+            }
+        },
+        "C:/Users/theet/Downloads/cmpm120/Pathfinder/assets/tiny-town-tileset.tmx#kenney-tiny-town": {
+            "scaleInDock": 1
+        },
+        "platformer-level-1.tmj": {
+            "scale": 1.1523148148148148,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 431.73965447971074,
+                "y": 225.198875050221
+            }
+        },
+        "platformer-level-1.tmj#kenny_tilemap_packed": {
+            "scaleInDock": 1
+        },
+        "platformerimplementation.tmj": {
+            "expandedObjectLayers": [
+                4
+            ],
+            "scale": 2,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1646.25,
+                "y": 134.75
+            }
+        },
+        "platformerimplementation.tmj#tilemap_packed": {
+            "scaleInDock": 1
+        },
+        "platformerimplementation.tmj#tilemap_packed_food": {
+            "scaleInDock": 1
+        },
+        "platformerimplementation.tmj#tilemap_packed_industrial": {
+            "scaleInDock": 1.5
+        },
+        "platformerimplementation.tmj#tilemap_packed_interface": {
+            "scaleInDock": 1
+        }
+    },
+    "last.imagePath": "C:/Users/theet/Downloads/cmpm120/PlatformerImplementation/assets",
+    "map.lastUsedFormat": "json",
+    "map.tileHeight": 18,
+    "map.tileWidth": 18,
+    "map.width": 100,
+    "openFiles": [
+        "platformerimplementation.tmj",
+        "C:/Users/theet/Downloads/cmpm120/Pathfinder/assets/tiny-town-tileset.tmx"
+    ],
+    "project": "untitled.tiled-project",
+    "recentFiles": [
+        "platformerimplementation.tmj",
+        "C:/Users/theet/Downloads/cmpm120/Pathfinder/assets/tiny-town-tileset.tmx",
+        "platformer-level-1.tmj"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 18,
+        "width": 18
+    }
+}
